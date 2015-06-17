@@ -1,4 +1,4 @@
-Cite this Github repository if you use DiscoPlot to generate figures 
+Cite the DiscoPlot preprint if you use DiscoPlot to generate figures 
 for publications:: 
 
     Sullivan MJ, Beatson SA. (2015) DiscoPlot: Discordant read visualisation.
