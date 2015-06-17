@@ -1,5 +1,6 @@
 Cite this Github repository if you use DiscoPlot to generate figures 
 for publications:: 
 
-    Sullivan MJ, Beatson SA. (2015) DiscoPlot: Discordant read visualisation. PeerJ PrePrints 3:e1274
+    Sullivan MJ, Beatson SA. (2015) DiscoPlot: Discordant read visualisation.
+    PeerJ PrePrints 3:e1274
     https://dx.doi.org/10.7287/peerj.preprints.1038v1
