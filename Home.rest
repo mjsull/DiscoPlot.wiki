@@ -1,17 +1,6 @@
 DiscoPlot
 =========
 
-.. image:: https://pypip.in/version/DiscoPlot/badge.svg
-        :target: https://pypi.python.org/pypi/DiscoPlot/
-        :alt: Latest Version
-
-.. image:: https://pypip.in/download/DiscoPlot/badge.svg
-        :target: https://pypi.python.org/pypi/DiscoPlot/
-        :alt: Downloads
-
-.. image:: https://travis-ci.org/BeatsonLab-MicrobialGenomics/DiscoPlot.svg?branch=master
-        :target: https://travis-ci.org/BeatsonLab-MicrobialGenomics/DiscoPlot
-        :alt: Build status
 
 
 DiscoPlot allows the user to quickly identify genomic rearrangements, 
