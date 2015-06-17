@@ -1,4 +1,4 @@
-.. image:: https://raw.githubusercontent.com/mjsull/DiscoPlot/master/pictures/Figure_3.png
+.. image::https://raw.githubusercontent.com/mjsull/DiscoPlot/master/pictures/Figure_3.png
         :target: https://raw.githubusercontent.com/mjsull/DiscoPlot/master/pictures/Figure_3.png
         :alt: DiscoPlot figure
         :width: 800px
