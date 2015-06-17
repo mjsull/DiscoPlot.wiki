@@ -1,1 +1,1 @@
-Written by mjsull (mjsull@gmail.com
+DiscoPlot - Visualising discordant reads.
