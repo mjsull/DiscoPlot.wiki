@@ -69,7 +69,7 @@ Add DiscoPlot to your path::
 
     $ echo 'export PATH=$PATH:/home/$USER/.local/bin/' >> ~/.bash_profile
 
-Finally install BLAST+
+Finally install BLAST+::
 
     $ sudo apt-get install ncbi-blast+ 
 
@@ -138,3 +138,10 @@ You can upgrade like this::
 
 **Please regularly check back to make sure you're running the most recent 
 DiscoPlot version.**
+
+.. _pip: http://www.pip-installer.org/en/latest/
+.. _libraries: https://github.com/BeatsonLab-MicrobialGenomics/DiscoPlot/blob/master/requirements.txt
+.. _gist: https://gist.github.com/mscook/ef7499fc9d2138f17c7f
+.. _pip installation instructions: http://pip.readthedocs.org/en/latest/installing.html
+.. _anaconda: http://continuum.io/downloads
+.. _BLAST: http://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/
