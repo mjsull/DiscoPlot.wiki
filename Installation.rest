@@ -7,7 +7,7 @@ You will need to install/have installed:
 To automatically generate BLAST aligments (For long read DiscoPlots) using DiscoPlot you will need to install/have installed:
     * ncbiblast+ >= 2.2.27
     
-You can check these are installed by::
+You can check these are installed by
     
     $ python --version
     $ blastn -version
@@ -54,11 +54,11 @@ computing but may be difficult to install. While *pip install *
 *--user DiscoPlot* may work we recommend you install these 3rd party packages 
 using apt-get.
 
-Run::
+Run
 
     $ sudo apt-get install python-numpy python-matplotlib 
 
-Now pip_ install DiscoPlot::
+Now pip_ install DiscoPlot
     
     $ pip install --user DiscoPlot
 
@@ -69,7 +69,7 @@ Add DiscoPlot to your path::
 
     $ echo 'export PATH=$PATH:/home/$USER/.local/bin/' >> ~/.bash_profile
 
-Finally install BLAST+::
+Finally install BLAST+
 
     $ sudo apt-get install ncbi-blast+ 
 
