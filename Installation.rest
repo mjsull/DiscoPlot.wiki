@@ -7,7 +7,7 @@ You will need to install/have installed:
 To automatically generate BLAST aligments (For long read DiscoPlots) using DiscoPlot you will need to install/have installed:
     * ncbiblast+ >= 2.2.27
     
-You can check these are installed by
+You can check these are installed by::
     
     $ python --version
     $ blastn -version
