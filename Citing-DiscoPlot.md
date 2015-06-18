@@ -1,5 +1,4 @@
-Cite the DiscoPlot preprint if you use DiscoPlot to generate figures 
-for publications:: 
+Please cite the DiscoPlot preprint if you use DiscoPlot to analyse data or generate figures for publications.
 
     Sullivan MJ, Beatson SA. (2015) DiscoPlot: Discordant read visualisation.
     PeerJ PrePrints 3:e1274
