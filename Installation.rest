@@ -110,6 +110,8 @@ Download and install numpy and matplotlib.
 To make this process easier you can download a distribution of python with matplotlib and numpy already installed
 such as anaconda_.
 
+Alternatively unofficial windows versions of these packages may be found at http://www.lfd.uci.edu/~gohlke/pythonlibs.
+
 pip install DiscoPlot::
     
     $ pip install DiscoPlot
